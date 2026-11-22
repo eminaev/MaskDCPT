@@ -1,0 +1,6 @@
+Image JL_Baidu_146.png is 531x352 but annotation says 550x352, clipping its boxes
+Image MLS_Bing_517.png is 624x418 but annotation says 644x435, clipping its boxes
+Image SGP_Google_024.png is 962x552 but annotation says 980x552, clipping its boxes
+Box [1062, 184, 36, 19] of image hv2_10.png lies outside its 980x650 frame, dropping it
+Box [1049, 214, 45, 22] of image hv2_16.png lies outside its 977x652 frame, dropping it
+Image hv3_106.png is 842x480 but annotation says 854x480, clipping its boxes

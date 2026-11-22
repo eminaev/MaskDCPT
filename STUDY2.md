@@ -88,6 +88,10 @@ The scripts expect the following layout under `datasets/`.
 | `bdd100k_raw/samples.json` | BDD100K 2020 detection labels of the validation set | [dgural/bdd100k](https://huggingface.co/datasets/dgural/bdd100k) |
 | `bdd100k_zip/extracted/bdd100k/images/100k/val` | BDD100K validation images | [hirundo-io/bdd100k-val](https://huggingface.co/datasets/hirundo-io/bdd100k-val) |
 
+`data/lists/` names every image used: `rtts.txt` (4322 images), `bdd100k_all.txt` (10,000 validation images), and the `bdd100k_rainy.txt`, `bdd100k_snowy.txt`, and `bdd100k_night.txt` subsets (738, 769, and 3929 images), defined by the weather and time-of-day attributes of the BDD100K labels.
+`data/lists/rtts_corrections.txt` lists the four RTTS images whose annotated size disagrees with the file, whose boxes are clipped to the frame, and the two boxes that lie outside their images and are dropped.
+`data/environment_maskdcpt.txt` and `data/environment_yolo.txt` pin every package of the two environments; the GPU driver was 535.247.01.
+
 BDD100K boxes of pedestrian, rider, and other person map to COCO person; bicycle, car, motorcycle, bus, train, truck, and traffic light map to the COCO classes of the same name; traffic sign, other vehicle, and trailer are dropped.
 This leaves 151,222 boxes in 10,000 images.
 
