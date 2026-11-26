@@ -1,8 +1,7 @@
 import argparse
-import json
-import shutil
 import os
 import random
+import shutil
 from pathlib import Path
 
 import cv2
@@ -12,50 +11,72 @@ from enhance import OPERATORS
 NAMES = ["person", "bicycle", "car", "motorcycle", "airplane", "bus", "train", "truck", "boat", "traffic light"]
 
 
-def pairs(images, labels):
-    names = sorted(name for name in os.listdir(images) if name.endswith(".jpg"))
-    found = [(name, os.path.splitext(name)[0] + ".txt") for name in names]
-    return [(os.path.join(images, name), os.path.join(labels, tag)) for name, tag in found if os.path.exists(os.path.join(labels, tag))]
+def pictures(folder):
+    return sorted(name for name in os.listdir(folder) if name.endswith(".jpg"))
 
 
-def chosen(variant, chooser):
-    return variant == "clean" or (variant == "mixed" and chooser.random() < 0.5)
+def touching(source, target):
+    if not os.path.exists(target):
+        os.link(source, target)
 
 
-def link(source, folder, name):
-    if not os.path.exists(os.path.join(folder, name)):
-        os.link(source, os.path.join(folder, name))
+def copy(source, target):
+    if not os.path.exists(target):
+        shutil.copy2(source, target)
 
 
-def picture(source, target):
-    cv2.imwrite(target, OPERATORS["clahe"](cv2.imread(source, cv2.IMREAD_COLOR)))
+def raw(source, target):
+    copy(source, target)
+
+
+def enhanced(source, target):
+    if not os.path.exists(target):
+        cv2.imwrite(target, OPERATORS["clahe"](cv2.imread(source, cv2.IMREAD_COLOR)))
+
+
+def label(source, target):
+    if not os.path.exists(target):
+        Path(target).write_text(Path(source).read_text() if os.path.exists(source) else "")
+
+
+def sample(images, count, seed):
+    names = [os.path.splitext(name)[0] for name in pictures(images)]
+    random.Random(seed).shuffle(names)
+    return names[:count]
 
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--images", default="/home/pc/claude/Study_I_handoff_v3/Study_I_main/data/converted/bdd100k_study2/images/train")
-    parser.add_argument("--labels", default="/home/pc/claude/Study_I_handoff_v3/Study_I_main/data/converted/bdd100k_study2/labels/train")
-    parser.add_argument("--enhanced", default="datasets/bdd100k/clahe/images")
+    parser.add_argument("--data", default="/home/pc/claude/Study_I_handoff_v3/Study_I_main/data/converted/bdd100k_study2")
+    parser.add_argument("--images")
+    parser.add_argument("--labels")
+    parser.add_argument("--enhanced", default="datasets/bdd100k/clahe_train")
     parser.add_argument("--out", required=True)
-    parser.add_argument("--variant", choices=["clean", "clahe", "mixed"], required=True)
-    parser.add_argument("--seed", type=int, default=0)
+    parser.add_argument("--variant", choices=["clean", "clahe", "mixed", "mixed42"], required=True)
+    parser.add_argument("--seed", type=int, default=42)
+    parser.add_argument("--count", type=int, default=30000)
     args = parser.parse_args()
-    chooser = random.Random(args.seed)
-    images, tags = os.path.join(args.out, "images/train"), os.path.join(args.out, "labels/train")
-    for folder in [images, tags]:
+    images = args.images or os.path.join(args.data, "images/train")
+    tags = args.labels or os.path.join(args.data, "labels/train")
+    target_images, target_tags = os.path.join(args.out, "images/train"), os.path.join(args.out, "labels/train")
+    for folder in [target_images, target_tags]:
         os.makedirs(folder, exist_ok=True)
-    for source, label in pairs(args.images, args.labels):
-        stem = os.path.splitext(os.path.basename(source))[0]
-        target = os.path.join(images, os.path.basename(source)) if chosen(args.variant, chooser) else os.path.join(images, stem + ".png")
-        if not os.path.exists(target):
-            shutil.copy2(source, target) if target.endswith(".jpg") else picture(os.path.join(args.enhanced, stem + ".png"), target)
-        link(label, tags, os.path.basename(label))
+    for stem in sample(images, args.count, args.seed):
+        label(os.path.join(tags, stem + ".txt"), os.path.join(target_tags, stem + ".txt"))
+        if args.variant == "clean":
+            raw(os.path.join(images, stem + ".jpg"), os.path.join(target_images, stem + ".jpg"))
+        elif args.variant == "clahe":
+            enhanced(os.path.join(args.enhanced, stem + ".png"), os.path.join(target_images, stem + ".png"))
+        else:
+            copy(os.path.join(images, stem + ".jpg"), os.path.join(target_images, f"{stem}_clean.jpg"))
+            copy(os.path.join(args.enhanced, stem + ".png"), os.path.join(target_images, f"{stem}_clahe.png"))
+            label(os.path.join(target_tags, stem + ".txt"), os.path.join(target_tags, f"{stem}_clahe.txt"))
     Path(os.path.join(args.out, "dataset.yaml")).write_text("\n".join([
         f"path: {os.path.abspath(args.out)}",
         "train: images/train",
         "val: images/train",
         "names:",
-        *[f"  {index}: {label}" for index, label in enumerate(NAMES)],
+        *[f"  {index}: {name}" for index, name in enumerate(NAMES)],
     ]) + "\n")
 
 
