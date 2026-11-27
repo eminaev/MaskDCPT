@@ -1,0 +1,4 @@
+Clean rank,Model,Mean precision,Mean recall,Mean mAP50,Mean mAP50-95,Datasets
+1,YOLOv8s,0.7024,0.4943,0.551,0.3518,2
+2,YOLO11s,0.6561,0.4828,0.53,0.3495,4
+3,YOLO26s,0.5343,0.4015,0.4424,0.2911,5

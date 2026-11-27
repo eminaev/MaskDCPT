@@ -1,0 +1,3 @@
+Robustness rank,Model,Mean corrupted mAP50,Mean robustness,Median robustness,Worst robustness,"Mean relative drop, %",Experiments
+1,YOLO26s,0.4236,0.7892,0.9005,0.0549,21.0767,45
+2,YOLO11s,0.4797,0.7589,0.812,0.2124,24.1138,15

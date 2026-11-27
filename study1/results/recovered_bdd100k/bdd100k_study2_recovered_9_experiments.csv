@@ -1,0 +1,10 @@
+﻿dataset,preprocessor,model,images,instances,precision,recall,map50,map50_95,baseline_map50,delta_map50,source
+bdd100k_study2,dcp,yolov8s,10000,150618,0.422,0.29,0.262,0.148,0.307,-0.045,PowerShell console log 2026-10-26
+bdd100k_study2,dcp,yolo11s,10000,150618,0.419,0.32,0.267,0.152,0.317,-0.050,PowerShell console log 2026-10-26
+bdd100k_study2,dcp,yolo26s,10000,150618,0.425,0.311,0.277,0.157,0.333,-0.056,PowerShell console log 2026-10-26
+bdd100k_study2,gamma,yolov8s,10000,150618,0.458,0.318,0.306,0.175,0.307,-0.001,PowerShell console log 2026-10-26
+bdd100k_study2,gamma,yolo11s,10000,150618,0.448,0.323,0.316,0.182,0.317,-0.001,PowerShell console log 2026-10-26
+bdd100k_study2,gamma,yolo26s,10000,150618,0.482,0.33,0.331,0.191,0.333,-0.002,PowerShell console log 2026-10-26
+bdd100k_study2,retinex,yolov8s,10000,150618,0.414,0.267,0.258,0.145,0.307,-0.049,PowerShell console log 2026-10-26
+bdd100k_study2,retinex,yolo11s,10000,150618,0.428,0.276,0.275,0.157,0.317,-0.042,PowerShell console log 2026-10-26
+bdd100k_study2,retinex,yolo26s,10000,150618,0.441,0.277,0.279,0.157,0.333,-0.054,PowerShell console log 2026-10-26

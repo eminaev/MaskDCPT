@@ -1,0 +1,19 @@
+﻿model,preprocessor,precision,recall,map50,map50_95,baseline_map50,delta_map50,relative_change_pct,source
+yolov8s,none,0.461,0.321,0.307,0.176,0.307,0.0,0.0,2026-10-26 console log
+yolo11s,none,0.45,0.323,0.317,0.182,0.317,0.0,0.0,2026-10-26 console log
+yolo26s,none,0.473,0.334,0.333,0.191,0.333,0.0,0.0,2026-10-26 console log
+yolov8s,clahe,0.469,0.339,0.308,0.177,0.307,0.001,0.326,Earlier reported results; source log to cross-check
+yolo11s,clahe,0.456,0.337,0.315,0.182,0.317,-0.002,-0.631,Earlier reported results; source log to cross-check
+yolo26s,clahe,0.476,0.326,0.326,0.188,0.333,-0.007,-2.102,Earlier reported results; source log to cross-check
+yolov8s,gamma,0.458,0.318,0.306,0.175,0.307,-0.001,-0.326,2026-10-26 console log
+yolo11s,gamma,0.448,0.323,0.316,0.182,0.317,-0.001,-0.315,2026-10-26 console log
+yolo26s,gamma,0.482,0.33,0.331,0.191,0.333,-0.002,-0.601,2026-10-26 console log
+yolov8s,dcp,0.422,0.29,0.262,0.148,0.307,-0.045,-14.658,2026-10-26 console log
+yolo11s,dcp,0.419,0.32,0.267,0.152,0.317,-0.05,-15.773,2026-10-26 console log
+yolo26s,dcp,0.425,0.311,0.277,0.157,0.333,-0.056,-16.817,2026-10-26 console log
+yolov8s,retinex,0.414,0.267,0.258,0.145,0.307,-0.049,-15.961,2026-10-26 console log
+yolo11s,retinex,0.428,0.276,0.275,0.157,0.317,-0.042,-13.249,2026-10-26 console log
+yolo26s,retinex,0.441,0.277,0.279,0.157,0.333,-0.054,-16.216,2026-10-26 console log
+yolov8s,msrcr,0.424,0.296,0.277,0.156,0.307,-0.03,-9.772,Earlier reported results; source log to cross-check
+yolo11s,msrcr,0.428,0.298,0.283,0.16,0.317,-0.034,-10.726,Earlier reported results; source log to cross-check
+yolo26s,msrcr,0.461,0.295,0.293,0.165,0.333,-0.04,-12.012,Earlier reported results; source log to cross-check

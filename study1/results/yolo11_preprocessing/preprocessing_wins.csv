@@ -1,0 +1,7 @@
+preprocessor,dataset_wins,win_rate_percent
+clahe,2,66.67
+none,1,33.33
+dcp,0,0.0
+gamma,0,0.0
+retinex,0,0.0
+msrcr,0,0.0

@@ -144,3 +144,13 @@ results/yolo/*
 !results/yolo/*.json
 *.pt
 *.ts
+
+# Study I is published with its code, results, and weights
+!study1/
+!study1/**/*.pt
+!study1/results/
+!study1/results/**
+!study1/manifests/
+!study1/manifests/**
+!study1/runs/
+!study1/runs/**
