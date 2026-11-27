@@ -1,6 +1,6 @@
 # Universal Image Restoration Pre-training via Masked Degradation Classification
 
-> This fork adds Study II of "Enhance, Restore, or Adapt? An Empirical Study of YOLO Object Detection under Adverse Imaging Conditions": NAFNetMobile, its distillation, and its evaluation in front of YOLO detectors. See [STUDY2.md](STUDY2.md).
+> This fork adds the experiments of "Enhance, Restore, or Adapt? An Empirical Study of YOLO Object Detection under Adverse Imaging Conditions". Study I, with the baselines, the classical operators, the corruptions, and the fine-tuning, is in [study1/](study1/README.md). Study II, with NAFNetMobile, its distillation, and its evaluation in front of YOLO detectors, is in [STUDY2.md](STUDY2.md). Neither study redistributes the images; both release the lists of the files they use and the per-file manifests.
 
 [JiaKui Hu](https://scholar.google.com/citations?user=VagFt-sAAAAJ), [Zhengjian Yao](https://scholar.google.com/citations?user=D8rEFlEAAAAJ), [Lujia Jin](https://scholar.google.com/citations?user=-BWasB8AAAAJ), [Yinghao Chen](), [Yanye Lu](https://scholar.google.com/citations?user=WSFToOMAAAAJ)*
 
