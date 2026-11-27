@@ -1,0 +1,6 @@
+dataset,preprocessor,mean_map50,mean_delta_map50,median_delta_map50,max_delta_map50,min_delta_map50,improved_levels,total_levels,improvement_rate_percent
+coco_c,clahe,0.538266,-0.006547,-0.007767,0.000303,-0.013191,1,15,6.666667
+coco_c,dcp,0.507724,-0.037089,-0.034673,-0.022839,-0.053151,0,15,0.0
+coco_c,gamma,0.546372,0.001558,0.002877,0.006833,-0.003494,10,15,66.666667
+coco_c,msrcr,0.506539,-0.038275,-0.043194,-0.026522,-0.046381,0,15,0.0
+coco_c,retinex,0.463799,-0.081015,-0.072599,-0.069705,-0.100185,0,15,0.0

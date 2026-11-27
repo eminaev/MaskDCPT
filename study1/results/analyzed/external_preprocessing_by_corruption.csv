@@ -1,0 +1,16 @@
+dataset,corruption,preprocessor,mean_map50,mean_delta_map50,max_delta_map50,improved_levels,total_levels,improvement_rate_percent
+coco_c,lenshading,clahe,0.589102,-0.001003,-0.000343,0,5,0.0
+coco_c,lenshading,dcp,0.538884,-0.051221,-0.048833,0,5,0.0
+coco_c,lenshading,gamma,0.592922,0.002816,0.003375,5,5,100.0
+coco_c,lenshading,msrcr,0.562616,-0.027489,-0.026522,0,5,0.0
+coco_c,lenshading,retinex,0.518448,-0.071657,-0.070117,0,5,0.0
+coco_c,memory,clahe,0.620729,-0.012237,-0.011419,0,5,0.0
+coco_c,memory,dcp,0.598004,-0.034961,-0.034126,0,5,0.0
+coco_c,memory,gamma,0.629593,-0.003372,-0.003112,0,5,0.0
+coco_c,memory,msrcr,0.591067,-0.041898,-0.036685,0,5,0.0
+coco_c,memory,retinex,0.536758,-0.096208,-0.091075,0,5,0.0
+coco_c,raindrop,clahe,0.404968,-0.006401,0.000303,1,5,20.0
+coco_c,raindrop,dcp,0.386285,-0.025084,-0.022839,0,5,0.0
+coco_c,raindrop,gamma,0.4166,0.005231,0.006833,5,5,100.0
+coco_c,raindrop,msrcr,0.365932,-0.045437,-0.043194,0,5,0.0
+coco_c,raindrop,retinex,0.33619,-0.075179,-0.069705,0,5,0.0

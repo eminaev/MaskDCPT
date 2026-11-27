@@ -1,0 +1,301 @@
+========== bdd100k_study2_clahe_yolo11s ==========
+
+
+========== bdd100k_study2_clahe_yolo26s ==========
+
+========== bdd100k_study2_clahe_yolov8s ==========
+
+========== bdd100k_study2_dcp_yolo11s ==========
+
+========== bdd100k_study2_dcp_yolo26s ==========
+
+========== bdd100k_study2_dcp_yolov8s ==========
+
+========== bdd100k_study2_gamma_yolo11s ==========
+
+========== bdd100k_study2_gamma_yolo26s ==========
+
+========== bdd100k_study2_gamma_yolov8s ==========
+
+========== bdd100k_study2_msrcr_yolo11s ==========
+
+========== bdd100k_study2_msrcr_yolo26s ==========
+
+========== bdd100k_study2_msrcr_yolov8s ==========
+
+========== bdd100k_study2_none_yolo11s ==========
+
+========== bdd100k_study2_none_yolo26s ==========
+
+========== bdd100k_study2_none_yolov8s ==========
+
+========== bdd100k_study2_none_yolov8s-2 ==========
+
+========== bdd100k_study2_retinex_yolo11s ==========
+
+========== bdd100k_study2_retinex_yolo26s ==========
+
+========== bdd100k_study2_retinex_yolov8s ==========
+Name                            Length
+----                            ------
+BoxF1_curve.png                 263342
+BoxPR_curve.png                 273280
+BoxP_curve.png                  304171
+BoxR_curve.png                  254797
+confusion_matrix.png            318439
+confusion_matrix_normalized.png 315558
+val_batch0_labels.jpg           522291
+val_batch0_pred.jpg             524635
+val_batch1_labels.jpg           464076
+val_batch1_pred.jpg             456496
+val_batch2_labels.jpg           441874
+val_batch2_pred.jpg             447789
+BoxF1_curve.png                 265424
+BoxPR_curve.png                 276666
+BoxP_curve.png                  292170
+BoxR_curve.png                  253636
+confusion_matrix.png            318334
+confusion_matrix_normalized.png 315811
+val_batch0_labels.jpg           522291
+val_batch0_pred.jpg             515776
+val_batch1_labels.jpg           464076
+val_batch1_pred.jpg             459826
+val_batch2_labels.jpg           441874
+val_batch2_pred.jpg             443424
+BoxF1_curve.png                 257681
+BoxPR_curve.png                 268695
+BoxP_curve.png                  293756
+BoxR_curve.png                  252373
+confusion_matrix.png            318549
+confusion_matrix_normalized.png 315539
+val_batch0_labels.jpg           522291
+val_batch0_pred.jpg             528830
+val_batch1_labels.jpg           464076
+val_batch1_pred.jpg             462502
+val_batch2_labels.jpg           441874
+val_batch2_pred.jpg             451100
+BoxF1_curve.png                 258600
+BoxPR_curve.png                 267910
+BoxP_curve.png                  292601
+BoxR_curve.png                  254441
+confusion_matrix.png            318635
+confusion_matrix_normalized.png 315592
+val_batch0_labels.jpg           454525
+val_batch0_pred.jpg             464297
+val_batch1_labels.jpg           407452
+val_batch1_pred.jpg             404685
+val_batch2_labels.jpg           380862
+val_batch2_pred.jpg             392579
+BoxF1_curve.png                 266385
+BoxPR_curve.png                 277870
+BoxP_curve.png                  299952
+BoxR_curve.png                  254131
+confusion_matrix.png            318136
+confusion_matrix_normalized.png 315564
+val_batch0_labels.jpg           454525
+val_batch0_pred.jpg             456526
+val_batch1_labels.jpg           407452
+val_batch1_pred.jpg             405478
+val_batch2_labels.jpg           380862
+val_batch2_pred.jpg             382274
+BoxF1_curve.png                 254589
+BoxPR_curve.png                 273272
+BoxP_curve.png                  297647
+BoxR_curve.png                  253303
+confusion_matrix.png            318524
+confusion_matrix_normalized.png 315550
+val_batch0_labels.jpg           454525
+val_batch0_pred.jpg             472677
+val_batch1_labels.jpg           407452
+val_batch1_pred.jpg             409532
+val_batch2_labels.jpg           380862
+val_batch2_pred.jpg             387490
+BoxF1_curve.png                 254589
+BoxPR_curve.png                 273272
+BoxP_curve.png                  297647
+BoxR_curve.png                  253303
+confusion_matrix.png            318524
+confusion_matrix_normalized.png 315550
+val_batch0_labels.jpg           454525
+val_batch0_pred.jpg             472677
+val_batch1_labels.jpg           407452
+val_batch1_pred.jpg             409532
+val_batch2_labels.jpg           380862
+val_batch2_pred.jpg             387490
+
+
+(adverse-yolo) PS D:\adverse-yolo> Get-Content (Get-PSReadLineOption).HistorySavePath -Encoding UTF8 |
+>>     Select-String -Pattern "name=.*bdd100k_study2" -Context 12,3
+
+  New-Item -ItemType Junction ``
+      -Path "$root\images\val" ``
+      -Target "D:\adverse-yolo\data\raw\bdd100k\val\images"
+  yolo detect val ``
+      model=yolo11s.pt ``
+      data=data/converted/bdd100k_study2/bdd100k_study2.yaml ``
+      split=val ``
+      imgsz=640 ``
+      batch=16 ``
+      device=0 ``
+      plots=True ``
+      project=runs/audit ``
+>     name=bdd100k_study2_yolo11s
+  $root = "D:\adverse-yolo\data\converted\bdd100k_study2"
+  New-Item -ItemType Directory -Force "$root\images" | Out-Null
+  foreach ($split in @("train", "val")) {`
+  '@ | Set-Content "$root\bdd100k_study2.yaml" -Encoding utf8
+  Get-ChildItem "$root\labels" -Recurse -Filter *.cache |`
+      Remove-Item -Force
+  yolo detect val ``
+      model=yolo11s.pt ``
+      data=data/converted/bdd100k_study2/bdd100k_study2.yaml ``
+      split=val ``
+      imgsz=640 ``
+      batch=16 ``
+      device=0 ``
+      plots=True ``
+      project=runs/audit ``
+>     name=bdd100k_study2_yolo11s_fixed
+  $root = "D:\adverse-yolo\data\converted\bdd100k_study2"
+  $link = "$root\images\val"
+  Get-Item $link | Format-List FullName,LinkType,Target
+  (Get-ChildItem "$root\images\val" -Filter *.jpg).Count
+  (Get-ChildItem "$root\labels\val" -Filter *.txt).Count
+  Get-ChildItem "$root" -Recurse -Filter *.cache | Remove-Item -Force
+  yolo detect val ``
+      model=yolo11s.pt ``
+      data=data/converted/bdd100k_study2/bdd100k_study2.yaml ``
+      split=val ``
+      imgsz=640 ``
+      batch=16 ``
+      device=0 ``
+      plots=True ``
+      project=runs/audit ``
+>     name=bdd100k_study2_yolo11s_verified
+  @'`
+  from pathlib import Path`
+  from collections import Counter`
+      workers=8 ``
+      optimizer=AdamW ``
+      lr0=0.001 ``
+      lrf=0.01 ``
+      weight_decay=0.0005 ``
+      freeze=10 ``
+      seed=42 ``
+      deterministic=True ``
+      close_mosaic=10 ``
+      amp=True ``
+      plots=True ``
+      project=runs/training ``
+>     name=yolo11s_bdd100k_study2_mixed_freeze10
+  cd D:\adverse-yolo\
+  conda activate adverse-yolo
+  yolo detect val ``
+      patience=10 ``
+      batch=8 ``
+      imgsz=640 ``
+      device=0 ``
+      workers=4 ``
+      optimizer=auto ``
+      seed=0 ``
+      deterministic=True ``
+      close_mosaic=10 ``
+      amp=True ``
+      plots=True ``
+      project=runs/training ``
+>     name=bdd100k_study2_clahe_yolo26s
+  cd d:\adverse-yolo
+  conda activate adverse-yolo
+  $run = "D:\adverse-yolo\runs\training\bdd100k_study2_clahe_yolo26s"
+  Get-ChildItem yolov8s.pt,yolo11s.pt,yolo26s.pt ``
+      -ErrorAction SilentlyContinue |`
+      Select-Object Name,Length
+  yolo detect val ``
+    model=yolov8s.pt ``
+    data=data/converted/bdd100k_study2/bdd100k_study2.yaml ``
+    split=val ``
+    imgsz=640 ``
+    batch=16 ``
+    device=0 ``
+    plots=True ``
+    project=runs/validation ``
+>   name=bdd100k_study2_none_yolov8s
+  cd D:\adverse-yolo
+  $models = @("yolov8s.pt", "yolo11s.pt", "yolo26s.pt")
+  foreach ($model in $models) {`
+      $name = $model.Replace(".pt", "")`
+  `
+      yolo detect val ``
+          model=$model ``
+          data=data/converted/bdd100k_study2/bdd100k_study2.yaml ``
+          split=val ``
+          imgsz=640 ``
+          batch=16 ``
+          device=0 ``
+          plots=True ``
+          project=runs/validation ``
+>         name=bdd100k_study2_none_$name`
+  }
+  cd D:\adverse-yolo\
+  conda activate adverse-yolo
+  foreach ($model in $models) {`
+      $name = $model.Replace(".pt", "")`
+  `
+      yolo detect val ``
+          model=$model ``
+          data=data/cache/bdd100k_study2_clahe_val_v2/bdd100k_study2_clahe.yaml ``
+          split=val ``
+          imgsz=640 ``
+          batch=16 ``
+          device=0 ``
+          plots=True ``
+          project=runs/validation ``
+>         name=bdd100k_study2_clahe_$name`
+  }
+  cd D:\adverse-yolo
+  $methods = @("dcp", "gamma", "retinex")
+      foreach ($model in $models) {`
+          $name = $model.Replace(".pt", "")`
+  `
+          yolo detect val ``
+              model=$model ``
+              data="data/cache/bdd100k_study2_${method}_val_v2/bdd100k_study2_${method}.yaml" ``
+              split=val ``
+              imgsz=640 ``
+              batch=16 ``
+              device=0 ``
+              plots=False ``
+              project=runs/validation ``
+>             name="bdd100k_study2_${method}_${name}"`
+      }`
+  }
+  cd D:\adverse-yolo
+  foreach ($model in $models) {`
+      $name = $model.Replace(".pt", "")`
+  `
+      yolo detect val ``
+          model=$model ``
+          data=data/cache/bdd100k_study2_msrcr_val_v2/bdd100k_study2_msrcr.yaml ``
+          split=val ``
+          imgsz=640 ``
+          batch=16 ``
+          device=0 ``
+          plots=False ``
+          project=runs/validation ``
+>         name="bdd100k_study2_msrcr_$name"`
+  }
+  cd D:\adverse-yolo
+  @'`
+  Get-Content (Get-PSReadLineOption).HistorySavePath -Encoding UTF8 |`
+      Select-String -Pattern "bdd100k_study2"
+  Get-ChildItem .\runs\validation -Directory |`
+      Where-Object {`
+          $_.Name -match "^bdd100k_study2_"`
+      } |`
+      ForEach-Object {`
+          Write-Host "`n========== $($_.Name) =========="`
+          Get-ChildItem $_.FullName -Recurse -File |`
+              Select-Object Name, Length`
+      }
+  Get-Content (Get-PSReadLineOption).HistorySavePath -Encoding UTF8 |`
+>     Select-String -Pattern "name=.*bdd100k_study2" -Context 12,3

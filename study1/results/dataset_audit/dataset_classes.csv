@@ -1,0 +1,281 @@
+﻿yaml,split,class_id,class_name,objects
+data\converted\acdc\acdc.yaml,train,0,person,1657
+data\converted\acdc\acdc.yaml,train,1,bicycle,344
+data\converted\acdc\acdc.yaml,train,2,car,6450
+data\converted\acdc\acdc.yaml,train,3,motorcycle,239
+data\converted\acdc\acdc.yaml,train,5,bus,168
+data\converted\acdc\acdc.yaml,train,6,train,212
+data\converted\acdc\acdc.yaml,train,7,truck,537
+data\converted\acdc\acdc.yaml,val,0,person,518
+data\converted\acdc\acdc.yaml,val,1,bicycle,68
+data\converted\acdc\acdc.yaml,val,2,car,1836
+data\converted\acdc\acdc.yaml,val,3,motorcycle,59
+data\converted\acdc\acdc.yaml,val,5,bus,49
+data\converted\acdc\acdc.yaml,val,6,train,46
+data\converted\acdc\acdc.yaml,val,7,truck,106
+data\converted\bdd100k_coco\bdd100k_coco.yaml,train,0,person,95957
+data\converted\bdd100k_coco\bdd100k_coco.yaml,train,1,bicycle,186301
+data\converted\bdd100k_coco\bdd100k_coco.yaml,train,2,car,714121
+data\converted\bdd100k_coco\bdd100k_coco.yaml,train,3,motorcycle,3002
+data\converted\bdd100k_coco\bdd100k_coco.yaml,train,5,bus,30012
+data\converted\bdd100k_coco\bdd100k_coco.yaml,train,6,train,7227
+data\converted\bdd100k_coco\bdd100k_coco.yaml,train,7,truck,11688
+data\converted\bdd100k_coco\bdd100k_coco.yaml,train,9,traffic light,239961
+data\converted\bdd100k_coco\bdd100k_coco.yaml,val,0,person,13914
+data\converted\bdd100k_coco\bdd100k_coco.yaml,val,1,bicycle,26891
+data\converted\bdd100k_coco\bdd100k_coco.yaml,val,2,car,102540
+data\converted\bdd100k_coco\bdd100k_coco.yaml,val,3,motorcycle,452
+data\converted\bdd100k_coco\bdd100k_coco.yaml,val,5,bus,4247
+data\converted\bdd100k_coco\bdd100k_coco.yaml,val,6,train,1007
+data\converted\bdd100k_coco\bdd100k_coco.yaml,val,7,truck,1597
+data\converted\bdd100k_coco\bdd100k_coco.yaml,val,9,traffic light,34915
+data\converted\bdd100k_coco\bdd100k_coco.yaml,test,0,person,25944
+data\converted\bdd100k_coco\bdd100k_coco.yaml,test,1,bicycle,52840
+data\converted\bdd100k_coco\bdd100k_coco.yaml,test,2,car,205150
+data\converted\bdd100k_coco\bdd100k_coco.yaml,test,3,motorcycle,841
+data\converted\bdd100k_coco\bdd100k_coco.yaml,test,5,bus,8704
+data\converted\bdd100k_coco\bdd100k_coco.yaml,test,6,train,1998
+data\converted\bdd100k_coco\bdd100k_coco.yaml,test,7,truck,3217
+data\converted\bdd100k_coco\bdd100k_coco.yaml,test,9,traffic light,69006
+data\converted\coco_val2017\coco_val2017.yaml,train,0,person,10777
+data\converted\coco_val2017\coco_val2017.yaml,train,1,bicycle,314
+data\converted\coco_val2017\coco_val2017.yaml,train,2,car,1918
+data\converted\coco_val2017\coco_val2017.yaml,train,3,motorcycle,367
+data\converted\coco_val2017\coco_val2017.yaml,train,4,airplane,143
+data\converted\coco_val2017\coco_val2017.yaml,train,5,bus,283
+data\converted\coco_val2017\coco_val2017.yaml,train,6,train,190
+data\converted\coco_val2017\coco_val2017.yaml,train,7,truck,414
+data\converted\coco_val2017\coco_val2017.yaml,train,8,boat,424
+data\converted\coco_val2017\coco_val2017.yaml,train,9,traffic light,634
+data\converted\coco_val2017\coco_val2017.yaml,train,10,fire hydrant,101
+data\converted\coco_val2017\coco_val2017.yaml,train,11,stop sign,75
+data\converted\coco_val2017\coco_val2017.yaml,train,12,parking meter,60
+data\converted\coco_val2017\coco_val2017.yaml,train,13,bench,411
+data\converted\coco_val2017\coco_val2017.yaml,train,14,bird,427
+data\converted\coco_val2017\coco_val2017.yaml,train,15,cat,202
+data\converted\coco_val2017\coco_val2017.yaml,train,16,dog,218
+data\converted\coco_val2017\coco_val2017.yaml,train,17,horse,272
+data\converted\coco_val2017\coco_val2017.yaml,train,18,sheep,354
+data\converted\coco_val2017\coco_val2017.yaml,train,19,cow,372
+data\converted\coco_val2017\coco_val2017.yaml,train,20,elephant,252
+data\converted\coco_val2017\coco_val2017.yaml,train,21,bear,71
+data\converted\coco_val2017\coco_val2017.yaml,train,22,zebra,266
+data\converted\coco_val2017\coco_val2017.yaml,train,23,giraffe,232
+data\converted\coco_val2017\coco_val2017.yaml,train,24,backpack,371
+data\converted\coco_val2017\coco_val2017.yaml,train,25,umbrella,407
+data\converted\coco_val2017\coco_val2017.yaml,train,26,handbag,540
+data\converted\coco_val2017\coco_val2017.yaml,train,27,tie,252
+data\converted\coco_val2017\coco_val2017.yaml,train,28,suitcase,299
+data\converted\coco_val2017\coco_val2017.yaml,train,29,frisbee,115
+data\converted\coco_val2017\coco_val2017.yaml,train,30,skis,241
+data\converted\coco_val2017\coco_val2017.yaml,train,31,snowboard,69
+data\converted\coco_val2017\coco_val2017.yaml,train,32,sports ball,260
+data\converted\coco_val2017\coco_val2017.yaml,train,33,kite,327
+data\converted\coco_val2017\coco_val2017.yaml,train,34,baseball bat,145
+data\converted\coco_val2017\coco_val2017.yaml,train,35,baseball glove,148
+data\converted\coco_val2017\coco_val2017.yaml,train,36,skateboard,179
+data\converted\coco_val2017\coco_val2017.yaml,train,37,surfboard,267
+data\converted\coco_val2017\coco_val2017.yaml,train,38,tennis racket,225
+data\converted\coco_val2017\coco_val2017.yaml,train,39,bottle,1013
+data\converted\coco_val2017\coco_val2017.yaml,train,40,wine glass,341
+data\converted\coco_val2017\coco_val2017.yaml,train,41,cup,895
+data\converted\coco_val2017\coco_val2017.yaml,train,42,fork,215
+data\converted\coco_val2017\coco_val2017.yaml,train,43,knife,325
+data\converted\coco_val2017\coco_val2017.yaml,train,44,spoon,253
+data\converted\coco_val2017\coco_val2017.yaml,train,45,bowl,623
+data\converted\coco_val2017\coco_val2017.yaml,train,46,banana,370
+data\converted\coco_val2017\coco_val2017.yaml,train,47,apple,236
+data\converted\coco_val2017\coco_val2017.yaml,train,48,sandwich,177
+data\converted\coco_val2017\coco_val2017.yaml,train,49,orange,285
+data\converted\coco_val2017\coco_val2017.yaml,train,50,broccoli,312
+data\converted\coco_val2017\coco_val2017.yaml,train,51,carrot,365
+data\converted\coco_val2017\coco_val2017.yaml,train,52,hot dog,125
+data\converted\coco_val2017\coco_val2017.yaml,train,53,pizza,284
+data\converted\coco_val2017\coco_val2017.yaml,train,54,donut,328
+data\converted\coco_val2017\coco_val2017.yaml,train,55,cake,310
+data\converted\coco_val2017\coco_val2017.yaml,train,56,chair,1771
+data\converted\coco_val2017\coco_val2017.yaml,train,57,couch,261
+data\converted\coco_val2017\coco_val2017.yaml,train,58,potted plant,342
+data\converted\coco_val2017\coco_val2017.yaml,train,59,bed,163
+data\converted\coco_val2017\coco_val2017.yaml,train,60,dining table,695
+data\converted\coco_val2017\coco_val2017.yaml,train,61,toilet,179
+data\converted\coco_val2017\coco_val2017.yaml,train,62,tv,288
+data\converted\coco_val2017\coco_val2017.yaml,train,63,laptop,231
+data\converted\coco_val2017\coco_val2017.yaml,train,64,mouse,106
+data\converted\coco_val2017\coco_val2017.yaml,train,65,remote,283
+data\converted\coco_val2017\coco_val2017.yaml,train,66,keyboard,153
+data\converted\coco_val2017\coco_val2017.yaml,train,67,cell phone,262
+data\converted\coco_val2017\coco_val2017.yaml,train,68,microwave,55
+data\converted\coco_val2017\coco_val2017.yaml,train,69,oven,143
+data\converted\coco_val2017\coco_val2017.yaml,train,70,toaster,9
+data\converted\coco_val2017\coco_val2017.yaml,train,71,sink,225
+data\converted\coco_val2017\coco_val2017.yaml,train,72,refrigerator,126
+data\converted\coco_val2017\coco_val2017.yaml,train,73,book,1129
+data\converted\coco_val2017\coco_val2017.yaml,train,74,clock,267
+data\converted\coco_val2017\coco_val2017.yaml,train,75,vase,274
+data\converted\coco_val2017\coco_val2017.yaml,train,76,scissors,36
+data\converted\coco_val2017\coco_val2017.yaml,train,77,teddy bear,190
+data\converted\coco_val2017\coco_val2017.yaml,train,78,hair drier,11
+data\converted\coco_val2017\coco_val2017.yaml,train,79,toothbrush,57
+data\converted\coco_val2017\coco_val2017.yaml,val,0,person,10777
+data\converted\coco_val2017\coco_val2017.yaml,val,1,bicycle,314
+data\converted\coco_val2017\coco_val2017.yaml,val,2,car,1918
+data\converted\coco_val2017\coco_val2017.yaml,val,3,motorcycle,367
+data\converted\coco_val2017\coco_val2017.yaml,val,4,airplane,143
+data\converted\coco_val2017\coco_val2017.yaml,val,5,bus,283
+data\converted\coco_val2017\coco_val2017.yaml,val,6,train,190
+data\converted\coco_val2017\coco_val2017.yaml,val,7,truck,414
+data\converted\coco_val2017\coco_val2017.yaml,val,8,boat,424
+data\converted\coco_val2017\coco_val2017.yaml,val,9,traffic light,634
+data\converted\coco_val2017\coco_val2017.yaml,val,10,fire hydrant,101
+data\converted\coco_val2017\coco_val2017.yaml,val,11,stop sign,75
+data\converted\coco_val2017\coco_val2017.yaml,val,12,parking meter,60
+data\converted\coco_val2017\coco_val2017.yaml,val,13,bench,411
+data\converted\coco_val2017\coco_val2017.yaml,val,14,bird,427
+data\converted\coco_val2017\coco_val2017.yaml,val,15,cat,202
+data\converted\coco_val2017\coco_val2017.yaml,val,16,dog,218
+data\converted\coco_val2017\coco_val2017.yaml,val,17,horse,272
+data\converted\coco_val2017\coco_val2017.yaml,val,18,sheep,354
+data\converted\coco_val2017\coco_val2017.yaml,val,19,cow,372
+data\converted\coco_val2017\coco_val2017.yaml,val,20,elephant,252
+data\converted\coco_val2017\coco_val2017.yaml,val,21,bear,71
+data\converted\coco_val2017\coco_val2017.yaml,val,22,zebra,266
+data\converted\coco_val2017\coco_val2017.yaml,val,23,giraffe,232
+data\converted\coco_val2017\coco_val2017.yaml,val,24,backpack,371
+data\converted\coco_val2017\coco_val2017.yaml,val,25,umbrella,407
+data\converted\coco_val2017\coco_val2017.yaml,val,26,handbag,540
+data\converted\coco_val2017\coco_val2017.yaml,val,27,tie,252
+data\converted\coco_val2017\coco_val2017.yaml,val,28,suitcase,299
+data\converted\coco_val2017\coco_val2017.yaml,val,29,frisbee,115
+data\converted\coco_val2017\coco_val2017.yaml,val,30,skis,241
+data\converted\coco_val2017\coco_val2017.yaml,val,31,snowboard,69
+data\converted\coco_val2017\coco_val2017.yaml,val,32,sports ball,260
+data\converted\coco_val2017\coco_val2017.yaml,val,33,kite,327
+data\converted\coco_val2017\coco_val2017.yaml,val,34,baseball bat,145
+data\converted\coco_val2017\coco_val2017.yaml,val,35,baseball glove,148
+data\converted\coco_val2017\coco_val2017.yaml,val,36,skateboard,179
+data\converted\coco_val2017\coco_val2017.yaml,val,37,surfboard,267
+data\converted\coco_val2017\coco_val2017.yaml,val,38,tennis racket,225
+data\converted\coco_val2017\coco_val2017.yaml,val,39,bottle,1013
+data\converted\coco_val2017\coco_val2017.yaml,val,40,wine glass,341
+data\converted\coco_val2017\coco_val2017.yaml,val,41,cup,895
+data\converted\coco_val2017\coco_val2017.yaml,val,42,fork,215
+data\converted\coco_val2017\coco_val2017.yaml,val,43,knife,325
+data\converted\coco_val2017\coco_val2017.yaml,val,44,spoon,253
+data\converted\coco_val2017\coco_val2017.yaml,val,45,bowl,623
+data\converted\coco_val2017\coco_val2017.yaml,val,46,banana,370
+data\converted\coco_val2017\coco_val2017.yaml,val,47,apple,236
+data\converted\coco_val2017\coco_val2017.yaml,val,48,sandwich,177
+data\converted\coco_val2017\coco_val2017.yaml,val,49,orange,285
+data\converted\coco_val2017\coco_val2017.yaml,val,50,broccoli,312
+data\converted\coco_val2017\coco_val2017.yaml,val,51,carrot,365
+data\converted\coco_val2017\coco_val2017.yaml,val,52,hot dog,125
+data\converted\coco_val2017\coco_val2017.yaml,val,53,pizza,284
+data\converted\coco_val2017\coco_val2017.yaml,val,54,donut,328
+data\converted\coco_val2017\coco_val2017.yaml,val,55,cake,310
+data\converted\coco_val2017\coco_val2017.yaml,val,56,chair,1771
+data\converted\coco_val2017\coco_val2017.yaml,val,57,couch,261
+data\converted\coco_val2017\coco_val2017.yaml,val,58,potted plant,342
+data\converted\coco_val2017\coco_val2017.yaml,val,59,bed,163
+data\converted\coco_val2017\coco_val2017.yaml,val,60,dining table,695
+data\converted\coco_val2017\coco_val2017.yaml,val,61,toilet,179
+data\converted\coco_val2017\coco_val2017.yaml,val,62,tv,288
+data\converted\coco_val2017\coco_val2017.yaml,val,63,laptop,231
+data\converted\coco_val2017\coco_val2017.yaml,val,64,mouse,106
+data\converted\coco_val2017\coco_val2017.yaml,val,65,remote,283
+data\converted\coco_val2017\coco_val2017.yaml,val,66,keyboard,153
+data\converted\coco_val2017\coco_val2017.yaml,val,67,cell phone,262
+data\converted\coco_val2017\coco_val2017.yaml,val,68,microwave,55
+data\converted\coco_val2017\coco_val2017.yaml,val,69,oven,143
+data\converted\coco_val2017\coco_val2017.yaml,val,70,toaster,9
+data\converted\coco_val2017\coco_val2017.yaml,val,71,sink,225
+data\converted\coco_val2017\coco_val2017.yaml,val,72,refrigerator,126
+data\converted\coco_val2017\coco_val2017.yaml,val,73,book,1129
+data\converted\coco_val2017\coco_val2017.yaml,val,74,clock,267
+data\converted\coco_val2017\coco_val2017.yaml,val,75,vase,274
+data\converted\coco_val2017\coco_val2017.yaml,val,76,scissors,36
+data\converted\coco_val2017\coco_val2017.yaml,val,77,teddy bear,190
+data\converted\coco_val2017\coco_val2017.yaml,val,78,hair drier,11
+data\converted\coco_val2017\coco_val2017.yaml,val,79,toothbrush,57
+data\converted\dawn\dawn.yaml,train,0,person,477
+data\converted\dawn\dawn.yaml,train,1,bicycle,26
+data\converted\dawn\dawn.yaml,train,2,car,6454
+data\converted\dawn\dawn.yaml,train,3,motorcycle,81
+data\converted\dawn\dawn.yaml,train,5,bus,161
+data\converted\dawn\dawn.yaml,train,7,truck,646
+data\converted\dawn\dawn.yaml,val,0,person,477
+data\converted\dawn\dawn.yaml,val,1,bicycle,26
+data\converted\dawn\dawn.yaml,val,2,car,6454
+data\converted\dawn\dawn.yaml,val,3,motorcycle,81
+data\converted\dawn\dawn.yaml,val,5,bus,161
+data\converted\dawn\dawn.yaml,val,7,truck,646
+data\converted\dawn_clahe_mixed\dawn_clahe_mixed.yaml,train,0,person,646
+data\converted\dawn_clahe_mixed\dawn_clahe_mixed.yaml,train,1,bicycle,38
+data\converted\dawn_clahe_mixed\dawn_clahe_mixed.yaml,train,2,car,9084
+data\converted\dawn_clahe_mixed\dawn_clahe_mixed.yaml,train,3,motorcycle,116
+data\converted\dawn_clahe_mixed\dawn_clahe_mixed.yaml,train,5,bus,230
+data\converted\dawn_clahe_mixed\dawn_clahe_mixed.yaml,train,7,truck,914
+data\converted\dawn_clahe_mixed\dawn_clahe_mixed.yaml,val,0,person,70
+data\converted\dawn_clahe_mixed\dawn_clahe_mixed.yaml,val,1,bicycle,4
+data\converted\dawn_clahe_mixed\dawn_clahe_mixed.yaml,val,2,car,961
+data\converted\dawn_clahe_mixed\dawn_clahe_mixed.yaml,val,3,motorcycle,8
+data\converted\dawn_clahe_mixed\dawn_clahe_mixed.yaml,val,5,bus,21
+data\converted\dawn_clahe_mixed\dawn_clahe_mixed.yaml,val,7,truck,86
+data\converted\dawn_clahe_mixed\dawn_clahe_mixed.yaml,test,0,person,84
+data\converted\dawn_clahe_mixed\dawn_clahe_mixed.yaml,test,1,bicycle,3
+data\converted\dawn_clahe_mixed\dawn_clahe_mixed.yaml,test,2,car,951
+data\converted\dawn_clahe_mixed\dawn_clahe_mixed.yaml,test,3,motorcycle,15
+data\converted\dawn_clahe_mixed\dawn_clahe_mixed.yaml,test,5,bus,25
+data\converted\dawn_clahe_mixed\dawn_clahe_mixed.yaml,test,7,truck,103
+data\converted\dawn_split\dawn_split.yaml,train,0,person,323
+data\converted\dawn_split\dawn_split.yaml,train,1,bicycle,19
+data\converted\dawn_split\dawn_split.yaml,train,2,car,4542
+data\converted\dawn_split\dawn_split.yaml,train,3,motorcycle,58
+data\converted\dawn_split\dawn_split.yaml,train,5,bus,115
+data\converted\dawn_split\dawn_split.yaml,train,7,truck,457
+data\converted\dawn_split\dawn_split.yaml,val,0,person,70
+data\converted\dawn_split\dawn_split.yaml,val,1,bicycle,4
+data\converted\dawn_split\dawn_split.yaml,val,2,car,961
+data\converted\dawn_split\dawn_split.yaml,val,3,motorcycle,8
+data\converted\dawn_split\dawn_split.yaml,val,5,bus,21
+data\converted\dawn_split\dawn_split.yaml,val,7,truck,86
+data\converted\dawn_split\dawn_split.yaml,test,0,person,84
+data\converted\dawn_split\dawn_split.yaml,test,1,bicycle,3
+data\converted\dawn_split\dawn_split.yaml,test,2,car,951
+data\converted\dawn_split\dawn_split.yaml,test,3,motorcycle,15
+data\converted\dawn_split\dawn_split.yaml,test,5,bus,25
+data\converted\dawn_split\dawn_split.yaml,test,7,truck,103
+data\converted\road_subsets\coco_road8\coco_road8.yaml,train,0,person,10777
+data\converted\road_subsets\coco_road8\coco_road8.yaml,train,1,bicycle,314
+data\converted\road_subsets\coco_road8\coco_road8.yaml,train,2,car,1918
+data\converted\road_subsets\coco_road8\coco_road8.yaml,train,3,motorcycle,367
+data\converted\road_subsets\coco_road8\coco_road8.yaml,train,5,bus,283
+data\converted\road_subsets\coco_road8\coco_road8.yaml,train,6,train,190
+data\converted\road_subsets\coco_road8\coco_road8.yaml,train,7,truck,414
+data\converted\road_subsets\coco_road8\coco_road8.yaml,train,9,traffic light,634
+data\converted\road_subsets\coco_road8\coco_road8.yaml,val,0,person,10777
+data\converted\road_subsets\coco_road8\coco_road8.yaml,val,1,bicycle,314
+data\converted\road_subsets\coco_road8\coco_road8.yaml,val,2,car,1918
+data\converted\road_subsets\coco_road8\coco_road8.yaml,val,3,motorcycle,367
+data\converted\road_subsets\coco_road8\coco_road8.yaml,val,5,bus,283
+data\converted\road_subsets\coco_road8\coco_road8.yaml,val,6,train,190
+data\converted\road_subsets\coco_road8\coco_road8.yaml,val,7,truck,414
+data\converted\road_subsets\coco_road8\coco_road8.yaml,val,9,traffic light,634
+data\converted\road_subsets\coco_road8\coco_road8.yaml,test,0,person,10777
+data\converted\road_subsets\coco_road8\coco_road8.yaml,test,1,bicycle,314
+data\converted\road_subsets\coco_road8\coco_road8.yaml,test,2,car,1918
+data\converted\road_subsets\coco_road8\coco_road8.yaml,test,3,motorcycle,367
+data\converted\road_subsets\coco_road8\coco_road8.yaml,test,5,bus,283
+data\converted\road_subsets\coco_road8\coco_road8.yaml,test,6,train,190
+data\converted\road_subsets\coco_road8\coco_road8.yaml,test,7,truck,414
+data\converted\road_subsets\coco_road8\coco_road8.yaml,test,9,traffic light,634
+data\converted\rtts\rtts.yaml,train,0,person,11364
+data\converted\rtts\rtts.yaml,train,1,bicycle,698
+data\converted\rtts\rtts.yaml,train,2,car,25304
+data\converted\rtts\rtts.yaml,train,3,motorcycle,1231
+data\converted\rtts\rtts.yaml,train,5,bus,2589
+data\converted\rtts\rtts.yaml,val,0,person,11364
+data\converted\rtts\rtts.yaml,val,1,bicycle,698
+data\converted\rtts\rtts.yaml,val,2,car,25304
+data\converted\rtts\rtts.yaml,val,3,motorcycle,1231
+data\converted\rtts\rtts.yaml,val,5,bus,2589

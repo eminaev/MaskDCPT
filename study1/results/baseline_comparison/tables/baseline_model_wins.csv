@@ -1,0 +1,4 @@
+Model,Dataset wins,"Win rate, %"
+YOLO11s,3.0,75.0
+YOLO26s,1.0,25.0
+YOLOv8s,0.0,0.0

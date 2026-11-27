@@ -1,0 +1,11 @@
+Model,Preprocessor,Mean delta mAP50,Max delta mAP50,Min delta mAP50,Improved datasets,Evaluated datasets,"Improvement rate, %"
+YOLO26s,clahe,0.0136,0.0271,-0.0051,3,4,75.0
+YOLO26s,gamma,0.0034,0.0256,-0.0067,1,4,25.0
+YOLO26s,msrcr,-0.0181,-0.0128,-0.021,0,3,0.0
+YOLO26s,retinex,-0.0324,0.0108,-0.0534,1,4,25.0
+YOLO26s,dcp,-0.0457,0.0118,-0.0864,1,4,25.0
+YOLOv8s,clahe,0.028,0.0339,0.0221,2,2,100.0
+YOLOv8s,msrcr,-0.0076,-0.0061,-0.009,0,2,0.0
+YOLOv8s,gamma,-0.0118,-0.0094,-0.0142,0,2,0.0
+YOLOv8s,dcp,-0.0501,-0.0409,-0.0594,0,2,0.0
+YOLOv8s,retinex,-0.0518,-0.0502,-0.0534,0,2,0.0
