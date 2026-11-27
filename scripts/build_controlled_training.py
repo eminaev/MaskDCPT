@@ -68,7 +68,7 @@ def main():
         elif args.variant == "clahe":
             enhanced(os.path.join(args.enhanced, stem + ".png"), os.path.join(target_images, stem + ".png"))
         else:
-            copy(os.path.join(images, stem + ".jpg"), os.path.join(target_images, f"{stem}_clean.jpg"))
+            copy(os.path.join(images, stem + ".jpg"), os.path.join(target_images, stem + ".jpg"))
             copy(os.path.join(args.enhanced, stem + ".png"), os.path.join(target_images, f"{stem}_clahe.png"))
             label(os.path.join(target_tags, stem + ".txt"), os.path.join(target_tags, f"{stem}_clahe.txt"))
     Path(os.path.join(args.out, "dataset.yaml")).write_text("\n".join([

@@ -11,7 +11,7 @@ def main():
     parser.add_argument("--weights", default="pretrained_models/yolo11s.pt")
     parser.add_argument("--seed", type=int, required=True)
     parser.add_argument("--epochs", type=int, default=25)
-    parser.add_argument("--project", default="runs/controlled")
+    parser.add_argument("--project", default=os.path.abspath("runs/controlled"))
     parser.add_argument("--name", required=True)
     args = parser.parse_args()
     model = YOLO(args.weights)

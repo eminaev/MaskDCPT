@@ -8,7 +8,7 @@ build() {
 }
 train() {
     local variant=$1 seed=$2
-    [ -f "runs/controlled/${variant}_${seed}/summary.json" ] || "$detect" scripts/controlled_training.py --data "datasets/controlled/${variant}_${seed}/dataset.yaml" --seed "$seed" --name "${variant}_${seed}"
+    [ -f "runs/controlled/${variant}_${seed}/weights/best.pt" ] || "$detect" scripts/controlled_training.py --data "datasets/controlled/${variant}_${seed}/dataset.yaml" --seed "$seed" --name "${variant}_${seed}"
 }
 for variant in clean clahe mixed; do
     for seed in 0 1 2; do

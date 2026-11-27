@@ -56,4 +56,11 @@ def test_mixed_variant_holds_both_versions_of_every_drawn_image(tmp_path):
     drawn = random.randint(4, 9)
     out = built(str(tmp_path), "mixed", drawn, random.randint(0, 10**6))
     pictures = os.listdir(os.path.join(out, "images/train"))
-    assert_that(len([name for name in pictures if name.endswith("_clean.jpg")]), equal_to(len([name for name in pictures if name.endswith("_clahe.png")])), "the mixed variant does not hold both versions of every image")
+    assert_that(len([name for name in pictures if name.endswith(".jpg")]), equal_to(len([name for name in pictures if name.endswith("_clahe.png")])), "the mixed variant does not hold both versions of every image")
+
+
+def test_every_picture_of_the_mixed_variant_has_a_label_under_its_own_name(tmp_path):
+    out = built(str(tmp_path), "mixed", random.randint(4, 9), random.randint(0, 10**6))
+    from ultralytics.data.utils import img2label_paths
+    pictures = [os.path.join(out, "images/train", name) for name in os.listdir(os.path.join(out, "images/train"))]
+    assert_that([os.path.exists(path) for path in img2label_paths(pictures)], equal_to([True] * len(pictures)), "a picture of the mixed variant has no label under its own name")
