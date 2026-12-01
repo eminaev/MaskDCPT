@@ -10,24 +10,26 @@ It also repeats the Study I matrix of five classical enhancement operators on BD
 |---|---|---|
 | `basicsr/archs/nafnet_mobile_arch.py` | NAFNetMobile with batch normalization, the bounded gate, and folding for deployment | Section 3.4, Table 2 |
 | `basicsr/losses/feature_distill_loss.py` | Feature distillation loss with learned adapters | Section 3.4 |
-| `scripts/distill_mobile.py` | Distillation of the S and M students from the NAFNet 5D teacher | Table 6 |
+| `scripts/distill_mobile.py` | Distillation of the S and M students from the NAFNet 5D teacher | Tables 7 and 8 |
 | `scripts/export_torchscript.py` | Folding and TorchScript export of M for the latency measurements | Section 4.3.1 |
 | `scripts/rtts_to_yolo.py` | RTTS annotations to YOLO labels | Section 3.6 |
 | `scripts/bdd_to_yolo.py` | BDD100K validation annotations to YOLO labels with COCO class IDs and the rain, snow, and night subsets | Section 3.6 |
 | `scripts/restore_folder.py` | Restoration of an image folder with M | Section 3.4 |
-| `scripts/rtts_bootstrap.py` | Detector evaluation with the paired bootstrap over images | Table 8, Figure 5 |
+| `scripts/rtts_bootstrap.py` | Detector evaluation with the paired bootstrap over images | Table 9, Figure 5 |
+| `scripts/holm.py` | Holm multiple-comparison correction over the restoration and enhancement families | Sections 3.6, 4.2, 4.3.2 |
 | `scripts/enhance.py` | CLAHE, gamma correction, DCP, single-scale Retinex, and MSRCR with the parameters of Section 3.3 | Section 3.3 |
 | `scripts/enhancement_bootstrap.sh` | Enhancement of BDD100K with every operator and the paired bootstrap for three detectors and four subsets | Section 4.2, Table A6 |
-| `scripts/build_controlled_training.py` | Construction of the four training sets that differ only in composition | Section 4.4.2 |
+| `scripts/precision_bootstrap.sh` | fp16 restoration of RTTS and BDD100K and paired bootstrap verification | Section 4.3.2 |
+| `scripts/build_controlled_training.py` | Construction of the three training sets that differ only in composition | Section 4.4.2 |
 | `scripts/qualitative.py` | Selection of the example images and drawing of the qualitative figures | Section 4.5, Figures 7 and 8 |
-| `scripts/graphical_abstract.py` | Graphical abstract from the bootstrap results; the fine-tuning row uses the Study I numbers of Table 10 | Graphical abstract |
+| `scripts/graphical_abstract.py` | Graphical abstract from the bootstrap results; the fine-tuning row uses the Study I numbers of Table 11 | Graphical abstract |
 | `scripts/controlled_training.py` | Fine-tuning of YOLO11s on the controlled training sets | Section 4.4.2, Table 12 |
 | `scripts/controlled_evaluation.py` | Evaluation of the fine-tuned models on BDD100K, RTTS, DAWN, ACDC, and COCO road8 | Section 4.4.2, Table 12 |
-| `scripts/pipeline_latency.py` | Latency of the detector, of M, and of the whole pipeline | Table 9 |
+| `scripts/pipeline_latency.py` | Latency of the detector, of M, and of the whole pipeline | Table 10 |
 | `scripts/study2.sh` | All steps above in order | — |
 | `options/local/` | Restoration test configs and YOLO dataset configs | — |
-| `results/yolo/*.json` | Bootstrap and latency results used in the paper | Tables 8, 9, and A6 |
-| Results of the controlled fine-tuning comparison | Table 12 |
+| `results/yolo/*.json` | Bootstrap, Holm correction, and latency results used in the paper | Tables 9, 10, and A6 |
+| `results/controlled/*.json` | Results of the controlled fine-tuning comparison | Table 12 |
 | `tests/` | Unit tests for the new architecture, loss, export, operators, parallel bootstrap, box matching, and bootstrap reading | — |
 
 ## Environment
@@ -105,7 +107,7 @@ Each bootstrap file holds the full-set metrics of both inputs and the mean and 9
 `bootstrap.json` and `latency.json` belong to YOLOv8s; the other files carry the detector name.
 Files named `bdd_enhance_<operator>_<detector>_<subset>.json` hold the classical operator matrix; their DCP omits guided-filter refinement of the transmission.
 `results/controlled/` holds the mAP50 of every model of the controlled fine-tuning comparison on BDD100K, RTTS, DAWN, ACDC, and COCO road8.
-The four training sets differ only in composition: 30,000 clean images, the same 30,000 after CLAHE, and both sets together, so every image appears in a clean and in an enhanced form.
+The three training sets differ only in composition: 30,000 clean images, the same 30,000 after CLAHE, and both sets together, so every image appears in a clean and in an enhanced form.
 `scripts/build_controlled_training.py` names the clean copy of an image by its stem, because Ultralytics looks up the annotation of a picture under its own file name.
 `qualitative.json` names the selected images and counts, for each subset, the images on which the treatment raised or lowered the number of YOLOv8s true positives, over all images (`all`, the numbers in Section 4.5) and over the images with 1 to 30 annotated objects from which the examples are chosen (`eligible`).
 The bootstrap draws all resamples from one generator before scoring them in parallel, so results do not depend on the number of workers.

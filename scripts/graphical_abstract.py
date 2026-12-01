@@ -13,7 +13,7 @@ plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 13, "axes.spines
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "datasets")
 RESULTS = os.path.join(ROOT, "results/yolo")
-HAZE = {"YOLOv8s": "bootstrap.json", "YOLO11s": "bootstrap_yolo11s.json", "YOLO26s": "bootstrap_yolo26s.json"}
+HAZE = {"YOLOv8s": "rtts10k_bootstrap_yolov8s.json", "YOLO11s": "rtts10k_bootstrap_yolo11s.json", "YOLO26s": "rtts10k_bootstrap_yolo26s.json"}
 METHODS = {"CLAHE": "clahe", "Gamma": "gamma", "MSRCR": "msrcr", "DCP": "dcp", "Retinex": "retinex"}
 COLORS = {"YOLOv8s": "#1f77b4", "YOLO11s": "#ff7f0e", "YOLO26s": "#2ca02c"}
 INK, MUTED, GRID = "#222222", "#666666", "#d9d9d9"
@@ -39,7 +39,7 @@ def rows():
         },
         {
             "title": "B  Distilled restoration network",
-            "note": "6 M parameters, 14 ms per 720p frame",
+            "note": "6 M params, 14 ms fp16 (RTX 4090)",
             "picture": lambda: cv2.imread(f"{DATA}/rtts/restored_m/images/HazeDr_Google_637.png"),
             "caption": "restored RTTS haze image",
             "label": "NAFNetMobile-M in front of an unchanged detector (Study II)",

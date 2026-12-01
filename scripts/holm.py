@@ -6,8 +6,8 @@ import os
 
 
 def pvalue(mean, low, high):
-    half = (high - low) / 2
-    return math.erfc(abs(mean) / half / math.sqrt(2)) if half > 0 else 1.0
+    error = (high - low) / (2 * 1.959963984540054)
+    return math.erfc(abs(mean) / error / math.sqrt(2)) if error > 0 else 1.0
 
 
 def holm(raw):

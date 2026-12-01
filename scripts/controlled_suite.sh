@@ -16,7 +16,3 @@ for variant in clean clahe mixed; do
         train "$variant" "$seed"
     done
 done
-build mixed42 0
-for seed in 42 0 1; do
-    train mixed42 "$seed"
-done

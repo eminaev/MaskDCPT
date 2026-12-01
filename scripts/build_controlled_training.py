@@ -52,12 +52,13 @@ def main():
     parser.add_argument("--labels")
     parser.add_argument("--enhanced", default="datasets/bdd100k/clahe_train")
     parser.add_argument("--out", required=True)
-    parser.add_argument("--variant", choices=["clean", "clahe", "mixed", "mixed42"], required=True)
+    parser.add_argument("--variant", choices=["clean", "clahe", "mixed"], required=True)
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--count", type=int, default=30000)
     args = parser.parse_args()
     images = args.images or os.path.join(args.data, "images/train")
     tags = args.labels or os.path.join(args.data, "labels/train")
+    validation = os.path.join(args.data, "images/val")
     target_images, target_tags = os.path.join(args.out, "images/train"), os.path.join(args.out, "labels/train")
     for folder in [target_images, target_tags]:
         os.makedirs(folder, exist_ok=True)
@@ -74,7 +75,7 @@ def main():
     Path(os.path.join(args.out, "dataset.yaml")).write_text("\n".join([
         f"path: {os.path.abspath(args.out)}",
         "train: images/train",
-        "val: images/train",
+        f"val: {os.path.abspath(validation) if os.path.isdir(validation) else 'images/train'}",
         "names:",
         *[f"  {index}: {name}" for index, name in enumerate(NAMES)],
     ]) + "\n")

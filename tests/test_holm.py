@@ -11,7 +11,7 @@ from holm import holm, pvalue
 
 def test_pvalue_of_interval_excluding_zero_at_its_border_is_five_percent():
     half = random.uniform(0.001, 0.05)
-    assert_that(pvalue(1.959964 * half, 0.0, 2 * half), close_to(0.05, 1e-3), "pvalue of a border interval is not five percent")
+    assert_that(pvalue(half, 0.0, 2 * half), close_to(0.05, 1e-3), "pvalue of a border interval is not five percent")
 
 
 def test_pvalue_of_centered_interval_is_one():
